@@ -73,6 +73,20 @@ export const projects = [
   report: "https://github.com/Zungazzz/nepal-agri-price-analysis/blob/main/reports/nepal_agri_price_analysis_report.pdf",
   code: "https://github.com/Zungazzz/nepal-agri-price-analysis",
 },
+{
+  title: "Customer Shopping Behavior Analysis",
+  description:
+    "3,900 customer purchases cleaned in Python, queried with SQL in PostgreSQL and turned into an interactive Power BI dashboard covering revenue by category, age group, gender and state. Solo project, end to end.",
+  tags: ["Python", "pandas", "PostgreSQL", "SQL", "Power BI"],
+  metric: { value: "$233K", label: "revenue analysed across 3,900 customers" },
+  chart: {
+    label: "Revenue by product category in thousands of dollars: Clothing, Accessories, Footwear, Outerwear, falling",
+    values: [104, 74, 36, 19],
+  },
+  hue: 25,
+  report: "https://github.com/Zungazzz/customer_behaviour_analysis/blob/main/report/customer_behaviour_analysis.pdf",
+  code: "https://github.com/Zungazzz/customer_behaviour_analysis",
+},
 ];
 
 export const skills = [
