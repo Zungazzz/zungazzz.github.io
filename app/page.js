@@ -139,10 +139,20 @@ export default function Home() {
                   ))}
                 </ul>
                 <div className="case__links">
-                  <a className="btn btn--small btn--blue" href={p.live}>
+                  <a
+                    className="btn btn--small btn--blue"
+                    href={p.report}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     View
                   </a>
-                  <a className="btn btn--small btn--ghost" href={p.code}>
+                  <a
+                    className="btn btn--small btn--ghost"
+                    href={p.code}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     Code
                   </a>
                 </div>
