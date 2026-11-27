@@ -89,27 +89,19 @@ export const projects = [
 },
 {
   title: "Steam Review Explorer",
-  subtitle: "What players praise and complain about, across 5 games",
   description:
-    "Scraped and cleaned about 300,000 English Steam reviews for No Man's Sky, Cyberpunk 2077, " +
-    "Helldivers 2, Battlefield 2042 and Stardew Valley. Compared complaint themes by game, " +
-    "measured how patches and controversies moved sentiment (Battlefield 2042's Patch 8.8 cut " +
-    "thumbs-up from 64% to 32%), and showed that a trained classifier (AUC 0.96) far outperforms " +
-    "VADER (AUC 0.80) on gaming reviews. Includes an interactive dashboard and a documented " +
-    "sampling limitation.",
-  highlights: [
-    "9-10 hour scrape on Steam's public review API, with checkpointing and rate-limit backoff",
-    "Cleaning pipeline: duplicates, copy-paste, non-English, joke templates, hateful language",
-    "TF-IDF logistic regression vs VADER, judged on AUC because 85% of reviews are positive",
-    "Keyword themes plus BERTopic (MiniLM embeddings, UMAP, HDBSCAN)",
-    "Event analysis with confidence intervals; only 3 of 29 events had enough data, so the rest are reported as limits",
-  ],
-  tags: ["Python", "pandas", "scikit-learn", "NLP", "BERTopic", "Streamlit", "Plotly"],
-  links: {
-    live: "https://steamreviewanalysis-nu6vglnejbcawd4ypco4rq.streamlit.app/",
-    github: "https://github.com/Zungazzz/<repo-name>",
+    "300,000 English Steam reviews for five games scraped, cleaned and analysed in Python. Compares what players complain about in each game, measures how patches moved sentiment, and ends in a live Streamlit dashboard. Solo project, end to end.",
+  tags: ["Python", "pandas", "scikit-learn", "NLP", "Streamlit"],
+  metric: { value: "298k", label: "cleaned reviews analysed across 5 games" },
+  chart: {
+    label: "Helldivers 2 thumbs-up percent by hours played: under 2h, 2 to 10h, 10 to 50h, 50 to 200h, 200h and over, rising then falling",
+    values: [39, 88, 88, 77, 53],
   },
-}
+  hue: 300,
+  live: "https://steamreviewanalysis-nu6vglnejbcawd4ypco4rq.streamlit.app/",
+  report: "https://github.com/Zungazzz/steam-review-analysis/blob/main/README.md",
+  code: "https://github.com/Zungazzz/steam-review-analysis",
+},
 ];
 
 export const skills = [
