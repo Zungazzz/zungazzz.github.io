@@ -98,8 +98,7 @@ export const projects = [
     values: [39, 88, 88, 77, 53],
   },
   hue: 300,
-  live: "https://steamreviewanalysis-nu6vglnejbcawd4ypco4rq.streamlit.app/",
-  report: "https://github.com/Zungazzz/steam-review-analysis/blob/main/README.md",
+  report: "https://steamreviewanalysis-nu6vglnejbcawd4ypco4rq.streamlit.app/",
   code: "https://github.com/Zungazzz/steam-review-analysis",
 },
 ];
