@@ -87,6 +87,29 @@ export const projects = [
   report: "https://github.com/Zungazzz/customer_behaviour_analysis/blob/main/report/customer_behaviour_analysis.pdf",
   code: "https://github.com/Zungazzz/customer_behaviour_analysis",
 },
+{
+  title: "Steam Review Explorer",
+  subtitle: "What players praise and complain about, across 5 games",
+  description:
+    "Scraped and cleaned about 300,000 English Steam reviews for No Man's Sky, Cyberpunk 2077, " +
+    "Helldivers 2, Battlefield 2042 and Stardew Valley. Compared complaint themes by game, " +
+    "measured how patches and controversies moved sentiment (Battlefield 2042's Patch 8.8 cut " +
+    "thumbs-up from 64% to 32%), and showed that a trained classifier (AUC 0.96) far outperforms " +
+    "VADER (AUC 0.80) on gaming reviews. Includes an interactive dashboard and a documented " +
+    "sampling limitation.",
+  highlights: [
+    "9-10 hour scrape on Steam's public review API, with checkpointing and rate-limit backoff",
+    "Cleaning pipeline: duplicates, copy-paste, non-English, joke templates, hateful language",
+    "TF-IDF logistic regression vs VADER, judged on AUC because 85% of reviews are positive",
+    "Keyword themes plus BERTopic (MiniLM embeddings, UMAP, HDBSCAN)",
+    "Event analysis with confidence intervals; only 3 of 29 events had enough data, so the rest are reported as limits",
+  ],
+  tags: ["Python", "pandas", "scikit-learn", "NLP", "BERTopic", "Streamlit", "Plotly"],
+  links: {
+    live: "https://steamreviewanalysis-nu6vglnejbcawd4ypco4rq.streamlit.app/",
+    github: "https://github.com/Zungazzz/<repo-name>",
+  },
+}
 ];
 
 export const skills = [
